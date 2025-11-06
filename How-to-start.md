@@ -1,0 +1,2 @@
+To see most of the content of Mesophil´s Cities, you should enter the city.
+You can enter the city through a portal, with the same shape as a Nether Portal but built from Reinforced Deepslate instead of Obsidian.
