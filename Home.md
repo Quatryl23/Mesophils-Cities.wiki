@@ -1,4 +1,4 @@
-**Welcome to the Mesophil´s Cities wiki.**
+### Mesophil´s Cities Wiki
 
 What you can learn on this wiki:
 
@@ -7,4 +7,5 @@ What you can learn on this wiki:
 - _List of blocks and items (upcoming)_
 
 - _How to create your own style packs (upcoming)_
+
 
