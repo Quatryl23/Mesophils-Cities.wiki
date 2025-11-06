@@ -2,12 +2,12 @@
 ***
 
 * ### No longer indestructible
-* ### Used for building the **City Portal**
+* ### Used for building the _City Portal_
 
 ***
 
 ### How to destroy:
-* Use a Silverfish Bottle to infest the Reinforced Deepslate (or wait until Silverfish infest it by themselves)
-* Mine the Infested Reinforced Deepslate with a pickaxe or explode it (still quite tough though)
+* Use a _Silverfish Bottle_ to infest the _Reinforced Deepslate_ (or wait until Silverfish infest it by themselves)
+* Mine the _Infested Reinforced Deepslate_ with a pickaxe or explode it (still quite tough though)
 
  
