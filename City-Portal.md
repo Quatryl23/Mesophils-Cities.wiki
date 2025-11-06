@@ -2,13 +2,13 @@
 
 ***
 
-### Building a City Portal:
+### Building a City Portal
 * Same shape as a **_Nether Portal_**
 * Use [_Reinforced Deepslate_](https://github.com/Quatryl23/Mesophils-Cities/wiki/Reinforced-Deepslate) for the frame
 * Activate with a **_Clock_**
 
 ***
 
-### Destroying a City Portal:
+### Destroying a City Portal
 * Use a **_Silverfish Bottle_** to infest the [_Reinforced Deepslate_](https://github.com/Quatryl23/Mesophils-Cities/wiki/Reinforced-Deepslate)
 * Mine the **_Infested Reinforced Deepslate_**
