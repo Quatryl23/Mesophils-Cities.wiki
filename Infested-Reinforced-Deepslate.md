@@ -1,7 +1,7 @@
 ![](https://minecraft.wiki/images/Reinforced_Deepslate_JE1.png)
 ***
 
-´mesophils_cities:infested_reinforced_deepslate´
+`mesophils_cities:infested_reinforced_deepslate`
 * Infested version of [__Reinforced Deepslate__](https://github.com/Quatryl23/Mesophils-Cities/wiki/Reinforced-Deepslate)
 * Can be mined using a pickaxe
 
