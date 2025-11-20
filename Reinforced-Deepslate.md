@@ -1,3 +1,4 @@
+[](https://minecraft.wiki/images/thumb/Reinforced_Deepslate_JE1.png/150px-Reinforced_Deepslate_JE1.png?96376)
 
 ***
 
