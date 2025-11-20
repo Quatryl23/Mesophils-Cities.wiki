@@ -4,7 +4,7 @@
 * Edible (inficts poison when consumed)
 
 ***
-### How to obtain
+### Obtaining
 * Catch a Silverfish by right-clicking holding a Glass Bottle (`minecraft:glass_bottle`)
 
 ***
