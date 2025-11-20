@@ -6,6 +6,7 @@
 ***
 ### Obtaining
 * Catch a Silverfish by right-clicking holding a Glass Bottle (`minecraft:glass_bottle`)
+* Can be found in **Stronghold** and **Dungeon** chests.
 
 ***
 ### Usage
