@@ -1,2 +1,2 @@
-To see most of the content of Mesophil´s Cities, you should enter the city.
-You can enter the city through a portal, with the same shape as a Nether Portal but built from Reinforced Deepslate instead of Obsidian.
+Most of Mesophil´s Cities´s content is built around the City Dimension.
+To enter the City Dimension, you´ll need to build and ignite a [__City Portal__](https://github.com/Quatryl23/Mesophils-Cities/wiki/City-Portal).
