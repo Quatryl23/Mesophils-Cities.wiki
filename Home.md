@@ -1,4 +1,3 @@
-### Mesophil´s Cities Wiki
 
 - [Content](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Playable-Content)
 
