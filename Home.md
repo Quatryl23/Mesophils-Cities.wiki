@@ -1,11 +1,10 @@
 ### Mesophil´s Cities Wiki
 
-What you can learn on this wiki:
+- [Content](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Playable-Content)
 
-- _How to start (upcoming)_
+- [Technical Features](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Technical-Features)
 
-- [__List of Blocks and Items__](https://github.com/Quatryl23/Mesophils-Cities/wiki/List-of-Blocks-and-Items)
+- [Style Pack Creation](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Style-Pack-Creation)
 
-- _How to create your own style packs (upcoming)_
 
 
