@@ -1,3 +1,4 @@
+![](https://minecraft.wiki/images/Reinforced_Deepslate_JE1.png)
 ***
 
 * Infested version of [_Reinforced Deepslate_](https://github.com/Quatryl23/Mesophils-Cities/wiki/Reinforced-Deepslate)
