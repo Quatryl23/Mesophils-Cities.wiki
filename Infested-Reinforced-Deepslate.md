@@ -7,7 +7,7 @@
 
 ***
 
-### How to create
+### Creation
 
 * Right-click [__Reinforced Deepslate__](https://github.com/Quatryl23/Mesophils-Cities/wiki/Reinforced-Deepslate) with a [__Silverfish Bottle__](https://github.com/Quatryl23/Mesophils-Cities/wiki/Silverfish-Bottle)
 
