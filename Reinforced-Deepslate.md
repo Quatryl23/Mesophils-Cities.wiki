@@ -1,3 +1,5 @@
+![](https://minecraft.wiki/images/Reinforced_Deepslate_JE1.png)
+
 ***
 
 * No longer indestructible
