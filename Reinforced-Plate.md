@@ -1,4 +1,6 @@
-***
+
+<img width="320" height="320" alt="Reinforced Plate" src="https://github.com/user-attachments/assets/f0e0164d-ef88-4e10-9e34-1551eeb0f5ee" />
+
 `mesophils_cities:reinforced_plate`
 * Used to reinforce __Deepslate__ to create [__Reinforced Deepslate__](https://github.com/Quatryl23/Mesophils-Cities/wiki/Reinforced-Deepslate)
 
