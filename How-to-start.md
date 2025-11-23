@@ -6,4 +6,4 @@ If you decide to build it by yourself, you should start by building a Nether Por
 
 Either way, you need to activate the portal before you can enter the City. To do that, just use a **Clock** item how you´d use a **Flint and Steel** to light the **Nether Portal**. Note that the clock will be consumed.
 
-Now, just enter the portal. You´ve successfully found the City. Have fun exploring it!
+Now, just enter the portal. You´ve successfully reached the City. Have fun exploring it!
