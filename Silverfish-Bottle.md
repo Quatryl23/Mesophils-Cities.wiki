@@ -1,4 +1,8 @@
-***
+
+<img width="320" height="320" alt="silverfish_bottle" src="https://github.com/user-attachments/assets/a721246b-06b7-4c2b-864c-61bcfc93e0e5" />
+
+
+
 `mesophils_cities:silverfish_bottle`
 * Stackable to 16
 * Edible (inficts poison when consumed)
