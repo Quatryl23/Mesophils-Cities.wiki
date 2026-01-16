@@ -1,4 +1,4 @@
-## Step-by-Step Tutorial
+## Tutorial
 [https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Pack-Creation-Tutorial](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Pack-Creation-Tutorial)
 
 ## FAQ
