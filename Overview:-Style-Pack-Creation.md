@@ -4,7 +4,7 @@
 ## FAQ
 
 ### What are Style Packs?
-Style packs are used to provide structures and other configurations of city generation. They are datapacks that contain json files that are recognized by the Mesophil´s Cities mod and added to the pool of structures that can generate in the city. Therefore, multiple Style Packs can even be combined to generate a city containing randomly mixed structures of both packs (_was not tested though because there is currently only one Style Pack_).
+Style packs are used to provide structures and other configurations of city generation. They are datapacks that contain json files that are recognized by the Mesophil´s Cities mod and added to the pool of structures that can generate in the city. Therefore, multiple Style Packs can even be combined to generate a city containing randomly mixed structures of both packs (_was not tested though because of the lack of more Style Packs_).
 
 ### What knowledge is required to create your own Style Pack?
 There are a few things that are helpful to know, but not hard to learn by doing. These include:
