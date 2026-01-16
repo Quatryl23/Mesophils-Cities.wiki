@@ -58,7 +58,17 @@
 ```
 
 ## IMPORTANT DIRECTORIES AND FILES:
-| Directory/ File | Required if | Contains | Learn more |
-| ---             | ---         | ---         | ---                 |
-|`[STYLE PACK NAME]/pack.mcmeta` | ALWAYS | Datapack metadata | https://minecraft.wiki/w/Pack.mcmeta |
+**`*` represents your Style Pack´s name / id**
+
+**Note that the Minecraft wiki pages are made for the latest version, so the behavior in 1.20.1 might differ**
+| Directory/ File | Required for | Contains | Use case for Style Packs |  Learn more |
+| ---             | ---          | ---      | ---                      | ---         |
+|`*/pack.mcmeta` | ALWAYS REQUIRED | Datapack metadata |  | https://minecraft.wiki/w/Pack.mcmeta |
+|`*/data/*/loot_tables` | CUSTOM LOOT | Loot tables (_json_) | Loot found in chests etc. in buildings | https://minecraft.wiki/w/Loot_table |
+|`*/data/*/structures` | SAVED STRUCTURES | Structure files (_nbt_) | The buildings that generate in the City | https://minecraft.wiki/w/Structure_file |
+|`*/data/*/tags` | CUSTOM TAGS | Tag files (_json_) | Grouped blocks or items, e.g. for reference in Structure Processors or Loot Tables | https://minecraft.wiki/w/Tag_(Java_Edition) |
+|`*/data/*/worldgen/city_template_pool` | CITY GENERATION | Subfolders with different building types generated inside the city | Define what structure files may be placed for specific buildings, and how they are placed | |
+|`*/data/*/worldgen/city_template_pool/house` | HOUSE GENERATION | House Template Pools (_json_) named after the house size: `xxxzzz.json` with `xxx` being the width of the entrance and opposite-entrance side, `zzz` of the other two sides. | Define what structures are placed as houses and how they are placed | |
+
+Of course you can also use other datapack features for your Style Pack, those mentioned above are only the ones a Style Pack most likely to need
 
