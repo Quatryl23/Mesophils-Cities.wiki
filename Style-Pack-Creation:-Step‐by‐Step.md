@@ -10,3 +10,5 @@ _This step-by-step tutorial is meant to guide through the process of creating a 
 * Create a new folder named `data` containing another new folder also named like your Style Pack
 * Inside that innermost folder, create three new folders: `structures`, `loot_tables` and `worldgen`
 * Inside the `worldgen` folder, create a folder named `city_template_pool`
+
+## 2. Infrastructural base plan
