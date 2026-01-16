@@ -4,7 +4,7 @@
 
 # Style Pack Structure
 ```
-─ [STYLE PACK NAME] ─┐
+[STYLE PACK NAME] ─┐
                      ├─ data ─┐
                      │        ├─ [STYLE PACK NAME] ─┐ 
                      │        │                     ├─ loot_tables ── ...
