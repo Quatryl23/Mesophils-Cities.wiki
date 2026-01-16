@@ -1,1 +1,1 @@
-_upcoming_
+_This step-by-step tutorial is meant to guide through the process of creating a complete Style Pack. That does not mean that your Style Pack must be created exactly in that way and contain all the mentioned content._
