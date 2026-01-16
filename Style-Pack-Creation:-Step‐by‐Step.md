@@ -13,4 +13,4 @@ As someone who already knows how Style Packs are created, I can´t be sure that 
 * Inside the `worldgen` folder, create a folder named `city_template_pool`
 
 ## 2. Infrastructural base plan
-Decide what all the building/structure types should represent in your Style Pack. Houses will probably always represent some kind of house, but structures intended to generate paths, streets, train tracks and train station can be used for different purposes. To have a rough picture of how streets, tracks, stations etc. are distributed throughout the city, have a look at the [City Structure](https://github.com/Quatryl23/Mesophils-Cities/wiki/City-Structure) page.
+Decide what each building/structure type should represent in your Style Pack. Houses will probably always represent some kind of house, but structures intended to generate paths, streets, train tracks and stations can be used for different purposes. To get an idea of how streets, tracks, stations etc. are distributed throughout the city, have a look at the [City Structure](https://github.com/Quatryl23/Mesophils-Cities/wiki/City-Structure) page.
