@@ -82,3 +82,5 @@
 
 Of course you can also use other datapack features for your Style Pack, those mentioned above are only the ones a Style Pack most likely to need
 
+# Step-by-step instructions
+https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Pack-Creation:-Step-by-Step
