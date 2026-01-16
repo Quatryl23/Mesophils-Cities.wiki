@@ -71,6 +71,12 @@
 |`*/data/*/worldgen/city_template_pool/house` | HOUSE GENERATION | House Template Pools (_json_) named after the house size: `xxxzzz.json` with `xxx` being the width of the entrance and opposite-entrance side, `zzz` of the other two sides. | Define what structures are placed as houses and how they are placed | |
 |`*/data/*/worldgen/city_template_pool/path` | PATH GENERATION | One Path Template Pool (_json_) file named `path_004004.json` | Define what structures are used as 4x4 blocks path pieces | |
 |`*/data/*/worldgen/city_template_pool/street` | STREET GENERATION | Five Street Template Pools (_json_) for different street shapes: `straight.json` : ─, │; `curve.json` : ┌, ┐, └, ┘; `branch.json` : ├, ┤, ┬, ┴; `crossing.json` : ┼; `level_crossing.json` : ╪, ╫; | Define what structures are used for street generation | |
+|`*/data/*/worldgen/city_template_pool/train` | TRAIN GENERATION | Five Train Template Pools (_json_) for different track shapes: `straight.json` : ═, ║; `curve.json` : ╔, ╗, ╚, ╝; `branch.json` : ╠, ╣, ╦, ╩; `crossing.json` : ╬; | Define what structures are used for train track generation | |
+|`*/data/*/worldgen/city_template_pool/special/bridge.json` | BRIDGE GENERATION | A specification of Template Pools used to provide structures for the three parts the bridge is divided into | Define bridge generation | |
+|`*/data/*/worldgen/city_template_pool/special/station.json` | STATION GENERATION | A specification of Template Pools used to provide structures for the fifteen parts the train station is divided into | Define train station generation| |
+|`*/data/*/worldgen/city_template_pool/jigsaw` | JIGSAW VARIATION | Any Jigsaw Template Pools used for variation of other structures, especially interior of houses | Specify what structures connect to jigsaw blocks inside of structures generated in the City |  |
+|`*/data/*/worldgen/city_template_pool/custom` | ADDITIONAL POOLS | Template Pools you don´t want in other places. Pools here are ignored if not referenced elsewhere (like in `bridge.json` or `station.json`) | Template pools referenced in other pools | |
+
 
 Of course you can also use other datapack features for your Style Pack, those mentioned above are only the ones a Style Pack most likely to need
 
