@@ -5,54 +5,60 @@
 # Style Pack Structure
 ```
 [STYLE PACK NAME] ─┐
-                     ├─ data ─┐
-                     │        ├─ [STYLE PACK NAME] ─┐ 
-                     │        │                     ├─ loot_tables ── ...
-                     │        │                     │
-                     │        │                     ├─ structures ── ...
-                     │        │                     │
-                     │        │                     ├─ tags ── ...
-                     │        │                     │
-                     │        │                     └─ worldgen ─┐
-                     │        │                                  ├─ city_template_pool ─┐
-                     │        │                                  │                      ├─ custom ── ...
-                     │        │                                  │                      │
-                     │        │                                  │                      ├─ house ─┐
-                     │        │                                  │                      │         ├─ 012012.json
-                     │        │                                  │                      │         ├─ 012016.json
-                     │        │                                  │                      │         ├─ 012020.json
-                     │        │                                  │                      │         ├─ 012024.json
-                     │        │                                  │                      │         ├─ 012028.json
-                     │        │                                  │                      │         ├─ 012032.json
-                     │        │                                  │                      │         ├─ 016012.json
-                     │        │                                  │                      │         ├─ 016016.json
-                     │        │                                  │                      │        ...
-                     │        │                                  │                      │         
-                     │        │                                  │                      ├─ jigsaw ── ...
-                     │        │                                  │                      │
-                     │        │                                  │                      ├─ path ── path_004004.json
-                     │        │                                  │                      │ 
-                     │        │                                  │                      ├─ special ─┐
-                     │        │                                  │                      │           ├─ bridge.json
-                     │        │                                  │                      │           └─ station.json 
-                     │        │                                  │                      │
-                     │        │                                  │                      ├─ street ─┐
-                     │        │                                  │                      │          ├─ branch.json
-                     │        │                                  │                      │          ├─ crossing.json
-                     │        │                                  │                      │          ├─ curve.json
-                     │        │                                  │                      │          ├─ level_crossing.json
-                     │        │                                  │                      │          └─ straight.json
-                     │        │                                  │                      │
-                     │        │                                  │                      └─ train ─┐
-                     │        │                                  │                                ├─ branch.json
-                     │        │                                  │                                ├─ crossing.json
-                     │        │                                  │                                ├─ curve.json
-                     │        │                                  │                                └─ straight.json
-                     │        │                                  │
-                     │        │                                  └─ processor_list ── ...
-                     │        │
-                     │        │                     
-                     │        └─ minecraft ── worldgen ── template_pool ── ...
-                     │                      
-                     └─ pack.mcmeta
+                   ├─ data ─┐
+                   │        ├─ [STYLE PACK NAME] ─┐ 
+                   │        │                     ├─ loot_tables ── ...
+                   │        │                     │
+                   │        │                     ├─ structures ── ...
+                   │        │                     │
+                   │        │                     ├─ tags ── ...
+                   │        │                     │
+                   │        │                     └─ worldgen ─┐
+                   │        │                                  ├─ city_template_pool ─┐
+                   │        │                                  │                      ├─ custom ── ...
+                   │        │                                  │                      │
+                   │        │                                  │                      ├─ house ─┐
+                   │        │                                  │                      │         ├─ 012012.json
+                   │        │                                  │                      │         ├─ 012016.json
+                   │        │                                  │                      │         ├─ 012020.json
+                   │        │                                  │                      │         ├─ 012024.json
+                   │        │                                  │                      │         ├─ 012028.json
+                   │        │                                  │                      │         ├─ 012032.json
+                   │        │                                  │                      │         ├─ 016012.json
+                   │        │                                  │                      │         ├─ 016016.json
+                   │        │                                  │                      │        ...
+                   │        │                                  │                      │         
+                   │        │                                  │                      ├─ jigsaw ── ...
+                   │        │                                  │                      │
+                   │        │                                  │                      ├─ path ── path_004004.json
+                   │        │                                  │                      │ 
+                   │        │                                  │                      ├─ special ─┐
+                   │        │                                  │                      │           ├─ bridge.json
+                   │        │                                  │                      │           └─ station.json 
+                   │        │                                  │                      │
+                   │        │                                  │                      ├─ street ─┐
+                   │        │                                  │                      │          ├─ branch.json
+                   │        │                                  │                      │          ├─ crossing.json
+                   │        │                                  │                      │          ├─ curve.json
+                   │        │                                  │                      │          ├─ level_crossing.json
+                   │        │                                  │                      │          └─ straight.json
+                   │        │                                  │                      │
+                   │        │                                  │                      └─ train ─┐
+                   │        │                                  │                                ├─ branch.json
+                   │        │                                  │                                ├─ crossing.json
+                   │        │                                  │                                ├─ curve.json
+                   │        │                                  │                                └─ straight.json
+                   │        │                                  │
+                   │        │                                  └─ processor_list ── ...
+                   │        │
+                   │        │
+                   │        └─ minecraft ── worldgen ── template_pool ── ...
+                   │                      
+                   └─ pack.mcmeta
 ```
+
+## IMPORTANT DIRECTORIES AND FILES:
+| Directory/ File | Required if | Contains | Learn more |
+| ---             | ---         | ---         | ---                 |
+|`[STYLE PACK NAME]/pack.mcmeta` | ALWAYS | Datapack metadata | https://minecraft.wiki/w/Pack.mcmeta |
+
