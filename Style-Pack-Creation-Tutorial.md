@@ -70,7 +70,7 @@
 |`*/data/*/worldgen/city_template_pool` | CITY GENERATION | Subfolders with different building types generated inside the city | Define what structure files may be placed for specific buildings, and how they are placed | |
 |`*/data/*/worldgen/city_template_pool/house` | HOUSE GENERATION | House Template Pools (_json_) named after the house size: `xxxzzz.json` with `xxx` being the width of the entrance and opposite-entrance side, `zzz` of the other two sides. | Define what structures are placed as houses and how they are placed | |
 |`*/data/*/worldgen/city_template_pool/path` | PATH GENERATION | One Path Template Pool (_json_) file named `path_004004.json` | Define what structures are used as 4x4 blocks path pieces | |
-|`*/data/*/worldgen/city_template_pool/street` | STREET GENERATION | Five Street Template Pools (_json_) for different street shapes: `straight.json` : ─, │; `curve.json` : ┌, ┐, └, ┘; `branch.json` : ├, ┤, ┬, ┴; `crossing.json` : ┼; `level_crossing.json` : ╪, ╫; | Define what structures are used for street generation | |
+|`*/data/*/worldgen/city_template_pool/street` | STREET GENERATION | Five Street Template Pools (_json_) for different street shapes: `straight.json` : ─, │;      `curve.json` : ┌, ┐, └, ┘;      `branch.json` : ├, ┤, ┬, ┴;      `crossing.json` : ┼;      `level_crossing.json` : ╪, ╫; | Define what structures are used for street generation | |
 
 Of course you can also use other datapack features for your Style Pack, those mentioned above are only the ones a Style Pack most likely to need
 
