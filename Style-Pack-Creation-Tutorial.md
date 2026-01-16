@@ -57,7 +57,7 @@
                    └─ pack.mcmeta
 ```
 
-## Important Directories and files:
+## Important Directories and files
 **`*` represents your Style Pack´s name / id**
 
 **Note that the Minecraft wiki pages are made for the latest version, so the behavior in 1.20.1 might differ**
