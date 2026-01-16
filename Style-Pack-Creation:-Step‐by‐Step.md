@@ -16,3 +16,5 @@ As someone who already knows how Style Packs are created, I can´t be sure that 
 
 ## 2. Infrastructural base plan
 Decide what each building/structure type should represent in your Style Pack. Houses will probably always represent some kind of house, but structures intended to generate paths, streets, train tracks and stations can be used for different purposes. To get an idea of how streets, tracks, stations etc. are distributed throughout the city, have a look at the [City Structure](https://github.com/Quatryl23/Mesophils-Cities/wiki/City-Structure) page.
+
+## 3. Building structures
