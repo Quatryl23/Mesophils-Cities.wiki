@@ -22,3 +22,4 @@ Decide if you want your Style Pack´s structures to contain modded blocks, and w
 
 ## 4. Build houses
 * Start the Minecraft instance containing the [Style Pack Builder World](https://www.curseforge.com/minecraft/worlds/mesophils-cities-builder-world) and your chosen Mods.
+* Enter the **Style Pack Building** world
