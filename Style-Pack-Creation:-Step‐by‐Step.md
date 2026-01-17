@@ -34,3 +34,5 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Save the streets using the structure blocks. If you consider building mutliple street structures for variation, add something like `_1` to the structure name
 * Move the saved nbt files from `saves/Style Pack Building/generated` in your Minecraft instance folder to the `structures` folder of your Style Pack. I´d recommend putting them in a new folder called `street` inside the `structures` folder
 * Open the `worldgen/city_template_pool/street` folder in your Style Pack and create four Street Template Pools in there which reference the structures you just put into the `structures` or `structures/street` folder.
+
+## 5. Setting up a test world
