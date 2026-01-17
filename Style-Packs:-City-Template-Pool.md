@@ -29,3 +29,40 @@
 `elements`: List of structures, optionally with height and processors set
 
 # Templates
+
+## Street
+File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
+* Replace `STYLE_PACK_NAME`, `STRUCTURE_NAME` and `HEIGHT`
+* Replace `rotate` with `alt_rotate` if needed, probably only in `straight.json`
+```
+{
+    "directions": {
+        "rotate": {
+            "elements": [
+                {
+                    "location": "STYLE_PACK_NAME:street/STRUCTURE_NAME",
+                    "height": HEIGHT,
+                }
+            ]
+        }
+    }
+}
+```
+## Train Track
+File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
+* Replace `STYLE_PACK_NAME`, `STRUCTURE_NAME` and `HEIGHT`
+* Replace `rotate` with `alt_rotate` if needed, probably only in `straight.json`
+```
+{
+    "directions": {
+        "rotate": {
+            "elements": [
+                {
+                    "location": "STYLE_PACK_NAME:train/STRUCTURE_NAME",
+                    "height": HEIGHT,
+                }
+            ]
+        }
+    }
+}
+```
