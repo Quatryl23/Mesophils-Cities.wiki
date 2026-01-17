@@ -4,7 +4,7 @@ _This step-by-step tutorial is designed to guide you through the process of crea
 
 As someone who already knows how Style Packs are created, I can´t be sure that I didn´t overlook or forget important details when writing this. If something is unclear to you, please ask for help by opening a new issue. This will help making the tutorial as good and accessible as possible. Thank you!
 ## Preparations
-* Install the [Mesophil´s Cities Style Builder World](https://www.curseforge.com/minecraft/worlds/mesophils-cities-builder-world)
+* Install the [Mesophil´s Cities Style Pack Builder World](https://www.curseforge.com/minecraft/worlds/mesophils-cities-builder-world)
 
 ## 1. Datapack creation
 * Choose a name for your Style Pack
@@ -18,4 +18,7 @@ As someone who already knows how Style Packs are created, I can´t be sure that 
 Decide what each building/structure type should represent in your Style Pack. Houses will probably always represent some kind of house, but structures intended to generate paths, streets, train tracks and stations can be used for different purposes. To get an idea of how streets, tracks, stations etc. are distributed throughout the city, have a look at the [City Structure](https://github.com/Quatryl23/Mesophils-Cities/wiki/City-Structure) page.
 
 ## 3. Choose mods _(optional)_
-Decide if you want your Style Pack´s structures to contain modded blocks, and what Mods are required for that. Note that the more Mods you include, the more Mods need to be loaded when using your Style Pack. For complex modded blocks, you might have to [check](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Style-Pack-Creation#can-i-use-modded-blocks) if they work normally in world generation. 
+Decide if you want your Style Pack´s structures to contain modded blocks, and what Mods are required for that. Note that the more Mods you include, the more Mods need to be loaded when using your Style Pack. For complex modded blocks, you might have to [check](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Style-Pack-Creation#can-i-use-modded-blocks) if they work normally in world generation.
+
+## 4. Build houses
+* Start the Minecraft instance containing the [Style Pack Builder World](https://www.curseforge.com/minecraft/worlds/mesophils-cities-builder-world) and your chosen Mods.
