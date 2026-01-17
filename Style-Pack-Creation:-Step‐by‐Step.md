@@ -20,9 +20,16 @@ Decide what each building/structure type should represent in your Style Pack. Ho
 ## 3. Choose mods _(optional)_
 Decide if you want your Style Pack´s structures to contain modded blocks, and what Mods are required for that. Note that the more Mods you include, the more Mods need to be loaded when using your Style Pack. For complex modded blocks, you might have to [check](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Style-Pack-Creation#can-i-use-modded-blocks) if they work normally in world generation.
 
+Additionally, you can use mods to help you building. Mods like [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) or [Effortless Building](https://www.curseforge.com/minecraft/mc-mods/effortless-building) can help you build faster and are NOT required to play the Style Pack when you use them for building
+
 ## 4. Build houses
 * Start the Minecraft instance containing the [Style Pack Builder World](https://www.curseforge.com/minecraft/worlds/mesophils-cities-builder-world) and your chosen Mods.
 * Enter the **Style Pack Building** world. The spawn should look like this:
 ![World Spawn](https://github.com/user-attachments/assets/200ca253-8846-4b25-a5a8-453e0788a277)
 * You can ignore the chest and the pedestal for now, just read the signs on the first two wool columns
-* 
+* Next, follow the quartz highway until you reach the first plot with yellow concrete
+* These four build plots are made for the basic street structures:
+![Street Plots](https://github.com/user-attachments/assets/e7d32b4a-066d-4d10-a357-a8f031b6d046)
+* Build your streets on these plots. Make sure that the streets connect correctly to any other street at the yellow sides
+* Save the streets using the structure blocks. If you consider building mutliple street structures for variation, add something like `_1` to the structure name
+* Move the saved nbt files from `saves/Style Pack Building/generated` in your Minecraft instance folder to the `structures` folder of your Style Pack. I´d recommend putting them in a new folder called `street` inside the `structures` folder
