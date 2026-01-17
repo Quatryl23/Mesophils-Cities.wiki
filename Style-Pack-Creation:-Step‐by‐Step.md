@@ -34,6 +34,7 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * [Find out](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Determining-Ground-Level) at what height the structures have to generate for the ground level to be 63.
 * Save the streets using the structure blocks. If you consider building mutliple street structures for variation, add something like `_1` to the structure name
 * Move the saved nbt files from `saves/Style Pack Building/generated` in your Minecraft instance folder to the `structures` folder of your Style Pack. I´d recommend putting them in a new folder called `street` inside the `structures` folder
-* Open the `worldgen/city_template_pool/street` folder in your Style Pack and create four [Street Template Pools](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool#templates) in there which reference the structures you just put into the `structures` or `structures/street` folder and use the previously determined height.
+* Open the `worldgen/city_template_pool/street` folder in your Style Pack and create four [Street Template Pools](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool#templates) in there which reference the structures you just put into the `structures` or `structures/street` folder and use the previously determined height
+* If named correctly, these files are automatically recognized when loaded and replace the default street structures with your new ones
 
 ## 5. Setting up a test world
