@@ -24,3 +24,5 @@ Decide if you want your Style Pack´s structures to contain modded blocks, and w
 * Start the Minecraft instance containing the [Style Pack Builder World](https://www.curseforge.com/minecraft/worlds/mesophils-cities-builder-world) and your chosen Mods.
 * Enter the **Style Pack Building** world. The spawn should look like this:
 ![World Spawn](https://github.com/user-attachments/assets/200ca253-8846-4b25-a5a8-453e0788a277)
+* You can ignore the chest and the pedestal for now, just read the signs on the first two wool columns
+* 
