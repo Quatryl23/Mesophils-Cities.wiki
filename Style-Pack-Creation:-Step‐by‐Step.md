@@ -17,7 +17,7 @@ As someone who already knows how Style Packs are created, I can´t be sure that 
 ## 2. Infrastructural base plan
 Decide what each building/structure type should represent in your Style Pack. Houses will probably always represent some kind of house, but structures intended to generate paths, streets, train tracks and stations can be used for different purposes. To get an idea of how streets, tracks, stations etc. are distributed throughout the city, have a look at the [City Structure](https://github.com/Quatryl23/Mesophils-Cities/wiki/City-Structure) page or load a Mesophil´s Cities world without any Style Pack installed.
 
-## 3. Choose mods _(optional)_
+## 3. Choosing mods _(optional)_
 Decide if you want your Style Pack´s structures to contain modded blocks, and what Mods are required for that. Note that the more Mods you include, the more Mods need to be loaded when using your Style Pack. For complex modded blocks, you might have to [check](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Style-Pack-Creation#can-i-use-modded-blocks) if they work normally in world generation.
 
 Additionally, you can use mods to help you building. Mods like [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) or [Effortless Building](https://www.curseforge.com/minecraft/mc-mods/effortless-building) can help you build faster and are NOT required to play the Style Pack when you use them for building
