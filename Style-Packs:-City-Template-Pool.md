@@ -1,4 +1,4 @@
-
+# Syntax
 ```
 {
     "default_height": 61,
@@ -27,3 +27,5 @@
 `directions`: List of pools that apply to specific orientations of the structure. Use `rotate` or `alt_rotate` (depends on the rotation of the saved structure) to apply to all orientations, `x` and `z` for structures on the two axes and `north`, `south`, `east` and `west` for that exact orientation.  
 
 `elements`: List of structures, optionally with height and processors set
+
+# Templates
