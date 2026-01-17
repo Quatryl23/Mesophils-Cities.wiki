@@ -74,7 +74,7 @@
 |`*/data/*/worldgen/city_template_pool/special/station.json` | STATION GENERATION | A specification of Template Pools used to provide structures for the fifteen parts the train station is divided into | Define train station generation| |
 |`*/data/*/worldgen/city_template_pool/jigsaw` | JIGSAW VARIATION | Any Jigsaw Template Pools used for variation of other structures, especially interior of houses | Specify what structures connect to jigsaw blocks inside of structures generated in the City |  |
 |`*/data/*/worldgen/city_template_pool/custom` | ADDITIONAL POOLS | Template Pools you don´t want in other places. Pools placed here are ignored if not referenced elsewhere (like in `bridge.json` or `station.json`) | Template pools referenced in other pools | |
-|`*/data/*/worldgen/processor_list` | STRUCTURE PROCESSORS | Lists of Structure Processors (_json_) | Modifying the way buildings generate | https://minecraft.wiki/w/Processor_list |
+|`*/data/*/worldgen/processor_list` | STRUCTURE PROCESSORS | Lists of Structure Processors (_json_) | Modify the way buildings generate | https://minecraft.wiki/w/Processor_list |
 |`*/data/minecraft/worldgen/template_pool` | VANILLA STRUCTURE MODIFICATION | Template pools (_json_) overriding vanilla pools. | Add ruined City Portals to villages or other structures | https://minecraft.wiki/w/Template_pool |
 
 
