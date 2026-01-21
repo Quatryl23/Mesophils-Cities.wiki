@@ -38,3 +38,6 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * If named correctly, these files are automatically recognized when loaded and replace the default street structures with your new ones
 
 ## 5. Setting up a test world
+* Create a new world in the same Minecraft instance: Game mode Creative, cheats on and World Type: Default.
+* Move your Style Pack to the `datapacks` folder of your new world
+* Execute `/datapack enable "file/[STYLE PACK NAME]"`. If the command returns `Unknown data pack 'file/[STYLE PACK NAME]'`, check if your datapack was found using `/datapack list`. If the printed list doesn´t contain your datapack, check that your datapack is located in the correct folder
