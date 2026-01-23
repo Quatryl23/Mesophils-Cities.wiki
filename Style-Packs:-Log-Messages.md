@@ -1,6 +1,8 @@
 You can obtain helpful information about Style Pack loading through the logs, whenever you enter a world or reload the resources.
 These messages look like this:
 
+
+
 ### NO STYLE PACK/ EMPTY STYLE PACK(S):
 ```
 [07:37:48] [Render thread/INFO]:Loading city templates from datapacks
@@ -31,3 +33,5 @@ and right before a potential [Experimental Settings](https://minecraft.wiki/w/Da
 `[Server thread/INFO]:Starting integrated minecraft server version 1.20.1` message.
 
 **Note that the sum of the loaded templates and the fallback templates is not always the same, since a rotating template can replace multiple fallback templates.**
+
+## City Template Pool Loading Errors
