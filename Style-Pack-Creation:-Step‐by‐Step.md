@@ -51,3 +51,4 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Again, determine the correct height for the structures and save the structures using the structure blocks
 * Move the structures into the `structures` folder of your Style Pack, preferably the train-only structures into a subfolder called `train`, the level crossing into the `street` subfolder and the bridge pieces into their own `bridge` subfolder (in `structures` or `structures/street`)
 * Create [City Template Pools](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool#templates) for all new structures. For the bridge, you have to create a template pool for each of the pieces and [one for the whole bridge](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool#templates)
+* Test the new structures in the test world, correcting potential inaccuracies
