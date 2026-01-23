@@ -48,7 +48,7 @@ File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
     }
 }
 ```
-## Train Track
+## Train
 File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
 * Replace `STYLE_PACK_NAME`, `STRUCTURE_NAME` and `HEIGHT`
 * Replace `rotate` with `alt_rotate` if needed, probably only in `straight.json`
