@@ -44,7 +44,7 @@ In the folder meant for houses, a file was found whose name doesn´t match the n
 In the folder meant for streets, a file was found whose name is none of the permitted `straight.json`, `curve.json`, `branch.json`, `crossing.json`, `level_crossing.json`
 
 * `Found json file with invalid name Y at city_template_pool/train`  
-In the folder meant for train tracks, a file was found whose name is none of the permitted `straight.json`, `curve.json`, `branch.json`, `crossing.json`  
+In the folder meant for railway tracks, a file was found whose name is none of the permitted `straight.json`, `curve.json`, `branch.json`, `crossing.json`  
 _Might also be printed instead of the following one due to a bug_
 
 * `Found json file with invalid name Y at city_template_pool/path`  
