@@ -1,4 +1,4 @@
-For the Bridge or Station Template Pool, click [here]()
+For the Bridge or Station Template Pool, see [here]()
 
 # Syntax
 ```
