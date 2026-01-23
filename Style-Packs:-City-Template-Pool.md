@@ -68,4 +68,4 @@ File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
 ```
 
 # Errors
-[Potential City Template Pool loading errors]()
+[Potential City Template Pool loading errors](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Log-Messages)
