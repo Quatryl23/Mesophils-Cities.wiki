@@ -15,7 +15,7 @@ As someone who already knows how Style Packs are created, I can´t be sure that 
 * Inside the `worldgen` folder, create a folder named `city_template_pool`
 
 ## 2. Infrastructural base plan
-Decide what each building/structure type should represent in your Style Pack. Houses will probably always represent some kind of house, but structures intended to generate paths, streets, train tracks and stations can be used for different purposes. To get an idea of how streets, tracks, stations etc. are distributed throughout the city, have a look at the [City Structure](https://github.com/Quatryl23/Mesophils-Cities/wiki/City-Structure) page or load a Mesophil´s Cities world without any Style Pack installed.
+Decide what each building/structure type should represent in your Style Pack. Houses will probably always represent some kind of house, but structures intended to generate paths, streets, train routes and stations can be used for different purposes. To get an idea of how streets, train routes, stations etc. are distributed throughout the city, have a look at the [City Structure](https://github.com/Quatryl23/Mesophils-Cities/wiki/City-Structure) page or load a Mesophil´s Cities world without any Style Pack installed.
 
 ## 3. Choosing mods _(optional)_
 Decide if you want your Style Pack´s structures to contain modded blocks, and what Mods are required for that. Note that the more Mods you include, the more Mods need to be loaded when using your Style Pack. For complex modded blocks, you might have to [check](https://github.com/Quatryl23/Mesophils-Cities/wiki/Overview:-Style-Pack-Creation#can-i-use-modded-blocks) if they work normally in world generation.
@@ -45,3 +45,6 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Check if your streets generate instead of the default street structures. If they don´t, check the log for the [loading message](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Log-Messages) to see if the City template pools have been loaded correctly. If not, your Style Pack was probably not loaded
 * Check if the height of the streets is correct. When walking on the sidewalk, your Y coordinate should be `64.00000`. If needed, correct them in the datapack. Make sure to edit the files of your Style Pack that is located in your world´s `datapacks` folder and not in any copy. Then execute `/reload` and move a few hundred blocks or `/tp @s ~1000 ~ ~` where the old world generation should transition into the corrected one.
 * You can practically keep the test world open while you edit the style pack and just `/reload` + move whenever you want to test sth.
+
+## 6. Adding train routes
+* 
