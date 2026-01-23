@@ -31,7 +31,7 @@
 # Templates
 
 ## Street
-File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
+File Name: `straight.json`, `curve.json`, `branch.json`, `crossing.json` and `level_crossing.json`
 * Replace `STYLE_PACK_NAME`, `STRUCTURE_NAME` and `HEIGHT`
 * Replace `rotate` with `alt_rotate` if needed, probably only in `straight.json`
 ```
@@ -66,6 +66,23 @@ File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
     }
 }
 ```
-
+## Bridge (Piece)
+File Name: `bridge_main`, `bridge_left` and `bridge_right` OR `bridge_main_[NUMBER]`, `bridge_left_[NUMBER]` and `bridge_right_[NUMBER]` (when having 2+ bridges)
+* Replace `STYLE_PACK_NAME`, `STRUCTURE_NAME`, `HEIGHT` and `NUMBER`
+* You can remove `bridge_NUMBER/` if only using one bridge (of course this needs to correspond to your structure of the `structures` folder)
+```
+{
+    "directions": {
+        "north": {
+            "elements": [
+                {
+                    "location": "STYLE_PACK_NAME:street/bridge/bridge_NUMBER/STRUCTURE_NAME",
+                    "height": HEIGHT,
+                }
+            ]
+        }
+    }
+}
+```
 # Errors
 [Potential City Template Pool loading errors](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Log-Messages#city-template-pool-loading-errors)
