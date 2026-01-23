@@ -1,4 +1,4 @@
-For the Bridge or Station Template Pool, see [here]()
+For the Bridge or Station Template Pool, see [here](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Multi%E2%80%90Part-City-Template-Pool)
 
 # Syntax
 ```
