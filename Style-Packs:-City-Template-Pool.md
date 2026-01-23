@@ -66,3 +66,6 @@ File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
     }
 }
 ```
+
+# Errors
+[Potential City Template Pool loading errors]()
