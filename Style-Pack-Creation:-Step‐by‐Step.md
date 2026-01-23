@@ -41,3 +41,7 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Create a new world in the same Minecraft instance: Game mode Creative, cheats on and World Type: Default.
 * Move your Style Pack to the `datapacks` folder of your new world
 * Execute `/datapack enable "file/[STYLE PACK NAME]"`. If the command returns `Unknown data pack 'file/[STYLE PACK NAME]'`, check if your datapack was found using `/datapack list`. If the printed list doesn´t contain your datapack, check that your datapack is located in the correct folder
+* Execute `/city enter` to enter the City dimension
+* Check if your streets generate instead of the default street structures. If they don´t, check the log for the [loading message](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Log-Messages) to see if the City template pools have been loaded correctly. If not, your Style Pack was probably not loaded
+* Check if the height of the streets is correct. When walking on the sidewalk, your Y coordinate should be `64.00000`. If needed, correct them in the datapack. Make sure to edit the files of your Style Pack that is located in your world´s `datapacks` folder and not in any copy. Then execute `/reload` and move a few hundred blocks or `/tp @s ~1000 ~ ~` where the old world generation should transition into the corrected one.
+* You can practically keep the test world open while you edit the style pack and just `/reload` + move whenever you want to test sth.
