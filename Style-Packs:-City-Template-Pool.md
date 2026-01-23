@@ -1,3 +1,5 @@
+For the Bridge or Station Template Pool, click [here]()
+
 # Syntax
 ```
 {
