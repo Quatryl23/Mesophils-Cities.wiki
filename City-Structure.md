@@ -2,4 +2,4 @@
 
 **If you want to reproduce this for yourself, generate a world with Mesophil´s Cities but without a Style Pack and use a Worldmap mod like JourneyMap.**
 
-![City Structure Overview](https://github.com/user-attachments/assets/7ae5ad4d-e71c-496f-a14a-a5392b71ff29)
+![City Structure Overview](https://github.com/user-attachments/assets/c5bd45aa-37c6-4868-9a77-8343c6d81ed8)
