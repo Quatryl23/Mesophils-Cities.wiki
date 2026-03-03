@@ -1,3 +1,5 @@
+**City Template Pools are always placed inside the `data/[pack id]/worldgen/city_template_pool` folder**
+
 For the Bridge or Station Template Pool, see [here](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Multi%E2%80%90Part-City-Template-Pool)
 
 # Syntax
