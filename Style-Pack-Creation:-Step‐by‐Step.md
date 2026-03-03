@@ -61,7 +61,8 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Create one [special pool for the whole station](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Multi%E2%80%90Part-City-Template-Pool) containing the resource locations of the parts´ template pools
 
 ## 8. Adding footpaths
-
+* For the footpaths, fly all the way to the first build plot next to the spawn platform and build your 4x4 path piece there. Since the path generation just places these small pieces in enormous amounts to form paths, the best design is probably just a solid square of ground blocks of your choice (maybe a rare, alternative piece with decoration as well)
+* Save the structure, move it to a location inside the `structures` folder and create a [City Template Pool](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool#templates) for it
 
 ## 9. Adding a few houses
 * After adding all the necessary infrastructure for the city, you can start with the main component, the houses. I´d recommend adding a few houses first before thinking about details that can make the houses more diverse and interesting to explore. To add your first houses:
