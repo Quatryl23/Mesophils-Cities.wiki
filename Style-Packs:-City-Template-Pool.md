@@ -71,7 +71,7 @@ File Name: `straight.json`, `curve.json`, `branch.json` and `crossing.json`
 }
 ```
 ## Bridge (Piece)
-File Name: `bridge_main`, `bridge_left` and `bridge_right` OR `bridge_main_[NUMBER]`, `bridge_left_[NUMBER]` and `bridge_right_[NUMBER]` (when having 2+ bridges)
+File Name: `bridge_main.json`, `bridge_left.json` and `bridge_right.json` OR `bridge_main_[NUMBER].json`, `bridge_left_[NUMBER].json` and `bridge_right_[NUMBER].json` (when having 2+ bridges)
 * Replace `STYLE_PACK_NAME`, `STRUCTURE_NAME`, `HEIGHT` and `NUMBER`
 * You can remove `bridge_NUMBER/` if only using one bridge (of course this needs to correspond to your structure of the `structures` folder)
 ```
@@ -89,7 +89,7 @@ File Name: `bridge_main`, `bridge_left` and `bridge_right` OR `bridge_main_[NUMB
 }
 ```
 ## Station (Piece)
-File Name: `station_[X][Y]` or `station_[NUMBER]_[X][Y]` to handle multiple station alternatives. `[X]` and `[Y]` should describe the relative position of the piece in the whole structure. `[X]` ranges from 0 to 2 and `[Y]` from 0 to 4 (15 total pieces)
+File Name: `station_[X][Z].json` or `station_[NUMBER]_[X][Z].json` to handle multiple station alternatives. `[X]` and `[Z]` should describe the relative position of the piece in the whole structure. `[X]` ranges from 0 to 2 and `[Z]` from 0 to 4 (15 total pieces)
 * Replace `STYLE_PACK_NAME`, `STRUCTURE_NAME`, `HEIGHT` and `NUMBER`
 * You can remove `bridge_NUMBER/` if only using one bridge (of course this needs to correspond to your structure of the `structures` folder)
 ```
@@ -101,6 +101,29 @@ File Name: `station_[X][Y]` or `station_[NUMBER]_[X][Y]` to handle multiple stat
                     "location": "STYLE_PACK_NAME:station/station_NUMBER/STRUCTURE_NAME",
                     "height": HEIGHT,
                 }
+            ]
+        }
+    }
+}
+```
+## House
+File Name: `[X][Z].json`, with `[X]` and `[Z]` being the structure size along the respective axis. Make sure to always use 3 digits for `[X]` and 3 digits for `[Z]` (e.g. `016024.json` instead of `1624.json`)
+
+* Replace `STYLE_PACK_NAME`, `HEIGHT`
+
+* Replace `SIZE` with the structure size, exactly like the file name (without .json obviously)
+
+* Replace `NUMBER` with 1/2/3/4 for your 1st/2nd/3rd/4th house of the same size
+```
+{
+    "directions": {
+        "rotate": {
+            "elements": [
+                {
+                    "location": "STYLE_PACK_NAME:house/house_SIZE_NUMBER",
+                    "height": HEIGHT
+                }
+
             ]
         }
     }
