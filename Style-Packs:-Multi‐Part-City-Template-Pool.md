@@ -1,3 +1,5 @@
+**City Template Pools are always placed inside the `data/[pack id]/worldgen/city_template_pool` folder**
+
 # Syntax
 ### Bridge (`bridge.json`)
 ```
