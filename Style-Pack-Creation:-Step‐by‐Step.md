@@ -59,3 +59,12 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Save the structures, move them to your preferred position inside the `structures` folder and determine the ground height.
 * Create [City Template Pools](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool#templates) for all the parts preferably saved inside the `special` folder and named after the part `station_1_[xy]`, with `[xy]` being the relative position of the part in the whole structure.
 * Create one [special pool for the whole station](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Multi%E2%80%90Part-City-Template-Pool) containing the resource locations of the parts´ template pools
+
+## 8. Adding a few houses
+* After adding all the necessary infrastructure for the city, you can start with the main component, the houses. I´d recommend adding a few houses first before thinking about details that can make the houses more diverse and interesting to explore. To add your first houses:
+* Choose any of the remaining build plots in the builder world that have no colored outline. Your long-term goal is to fill all of these plots with buildings. 
+* Once you´ve chosen the plot, build the house. One key rule is that the houses will always border a street/path/train route on the north side (the side facing the quartz highway in the builder world). Every other side can border a street/path/train route as well but also other houses. Thus, if you build windows on these sides, consider using the [Optional Window Block](https://github.com/Quatryl23/Mesophils-Cities/wiki/Optional-Window-Block) for clean transitions in house placement.
+* Save your house structure, move it to `structures/house` and create a [City Template Pool](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool).
+* Repeat this for a few houses until you get used to building houses. Then continue.
+
+## 9. Adding loot
