@@ -61,7 +61,7 @@
 
 `weight`: Defines the weight of one alternative of the structure, optional, defaults to 1
 
-`[x]-[y]`: For one orientation, defines the template pool to generate a structure from as the piece at x, y. For bridges, there are only the three pieces `0-0`, `1-0` and `2-0`, for train stations these coordinates range from `0-0` to `2-4` (15 total pieces). The values must be resource locations of valid city template pools inside the `.../worldgen/city_template_pool` folder
+`[x]-[z]`: For one orientation, defines the template pool to generate a structure from as the piece at x, z. For bridges, there are only the three pieces `0-0`, `1-0` and `2-0`, for train stations these coordinates range from `0-0` to `2-4` (15 total pieces). The values must be resource locations of valid city template pools inside the `.../worldgen/city_template_pool` folder
 
 # Templates
 ## Bridge
