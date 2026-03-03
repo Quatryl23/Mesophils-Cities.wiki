@@ -106,21 +106,38 @@ File Name: `station_[X][Z].json` or `station_[NUMBER]_[X][Z].json` to handle mul
     }
 }
 ```
-## House
-File Name: `[X][Z].json`, with `[X]` and `[Z]` being the structure size along the respective axis. Make sure to always use 3 digits for `[X]` and 3 digits for `[Z]` (e.g. `016024.json` instead of `1624.json`)
-
-* Replace `STYLE_PACK_NAME`, `HEIGHT`
-
-* Replace `SIZE` with the structure size, exactly like the file name (without .json obviously)
-
-* Replace `NUMBER` with 1/2/3/4 for your 1st/2nd/3rd/4th house of the same size
+## Path
+File Name: `path_004004.json`
+* Replace `STYLE_PACK_NAME` and `HEIGHT`
 ```
 {
     "directions": {
         "rotate": {
             "elements": [
                 {
-                    "location": "STYLE_PACK_NAME:house/house_SIZE_NUMBER",
+                    "location": "STYLE_PACK_NAME:path/path_004004_1",
+                    "height": HEIGHT
+                }
+
+            ]
+        }
+    }
+}
+```
+
+## House
+File Name: `[X][Z].json`, with `[X]` and `[Z]` being the structure size along the respective axis. Make sure to always use 3 digits for `[X]` and 3 digits for `[Z]` (e.g. `016024.json` instead of `1624.json`)
+
+* Replace `STYLE_PACK_NAME` and `HEIGHT`
+
+* Replace `SIZE` with the structure size, exactly like the file name (without .json obviously)
+```
+{
+    "directions": {
+        "rotate": {
+            "elements": [
+                {
+                    "location": "STYLE_PACK_NAME:house/house_SIZE_1",
                     "height": HEIGHT
                 }
 
