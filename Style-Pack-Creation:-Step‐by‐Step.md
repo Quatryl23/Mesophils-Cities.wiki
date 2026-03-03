@@ -65,6 +65,10 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Choose any of the remaining build plots in the builder world that have no colored outline. Your long-term goal is to fill all of these plots with buildings. 
 * Once you´ve chosen the plot, build the house. One key rule is that the houses will always border a street/path/train route on the north side (the side facing the quartz highway in the builder world). Every other side can border a street/path/train route as well but also other houses. Thus, if you build windows on these sides, consider using the [Optional Window Block](https://github.com/Quatryl23/Mesophils-Cities/wiki/Optional-Window-Block) for clean transitions in house placement.
 * Save your house structure, move it to `structures/house` and create a [City Template Pool](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool).
-* Repeat this for a few houses until you get used to building houses. Then continue.
+* Repeat this for a few houses until you get used to building houses. Then continue with the following steps. Note that adding loot or house variations is not required for a complete style pack but can make your houses more detailed and thus more fun to explore. Another option is to first focus on completing the build process for all houses and then thinking about loot and house variation. In that case, skip steps 9 and 10 and continue with 11 first.
 
-## 9. Adding loot
+## 9. Adding loot _(optional)_
+
+## 10. Adding house variation _(optional)_
+
+## 11. Adding remaining houses
