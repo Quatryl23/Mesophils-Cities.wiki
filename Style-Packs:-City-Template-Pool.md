@@ -88,5 +88,23 @@ File Name: `bridge_main`, `bridge_left` and `bridge_right` OR `bridge_main_[NUMB
     }
 }
 ```
+## Station (Piece)
+File Name: `station_[X][Y]` or `station_[NUMBER]_[X][Y]` to handle multiple station alternatives. `[X]` and `[Y]` should describe the relative position of the piece in the whole structure. `[X]` ranges from 0 to 2 and `[Y]` from 0 to 4 (15 total pieces)
+* Replace `STYLE_PACK_NAME`, `STRUCTURE_NAME`, `HEIGHT` and `NUMBER`
+* You can remove `bridge_NUMBER/` if only using one bridge (of course this needs to correspond to your structure of the `structures` folder)
+```
+{
+    "directions": {
+        "north": {
+            "elements": [
+                {
+                    "location": "STYLE_PACK_NAME:station/station_NUMBER/STRUCTURE_NAME",
+                    "height": HEIGHT,
+                }
+            ]
+        }
+    }
+}
+```
 # Errors
 [Potential City Template Pool loading errors](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Log-Messages#city-template-pool-loading-errors)
