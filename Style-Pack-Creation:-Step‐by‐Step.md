@@ -64,7 +64,7 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * For the footpaths, fly all the way to the first build plot next to the spawn platform and build your 4x4 path piece there. Since the path generation just places these small pieces in enormous amounts to form paths, the best design is probably just a solid square of ground blocks of your choice (maybe a rare, alternative piece with decoration as well)
 * Save the structure, move it to a location inside the `structures` folder and create a [City Template Pool](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool#templates) for it
 
-## 9. Adding a few houses
+## 9. Adding the first houses
 * After adding all the necessary infrastructure for the city, you can start with the main component, the houses. I´d recommend adding a few houses first before thinking about details that can make the houses more diverse and interesting to explore. To add your first houses:
 * Choose any of the remaining build plots in the builder world that have no colored outline. Your long-term goal is to fill all of these plots with buildings. 
 * Once you´ve chosen the plot, build the house. One key rule is that the houses will always border a street/path/train route on the north side (the side facing the quartz highway in the builder world). Every other side can border a street/path/train route as well but also other houses. Thus, if you build windows on these sides, consider using the [Optional Window Block](https://github.com/Quatryl23/Mesophils-Cities/wiki/Optional-Window-Block) for clean transitions in house placement.
