@@ -20,7 +20,7 @@
 ---
 
 ### Setup
-* Can be setup in any dimension except for the City dimension
+* Can be setup in any dimension except the City
 * Once placed down, renders as a Glass block with an "OUTSIDE" sign on one side (the `facing` side)
 * The first time you right-click the block after placement with another block, the Optional Window Block should render as this block now, indicating that the `window` blockstate has been set
 * The second time you right-click the block with another block, a miniature version of that block should be rendered centrally inside the Optional Window Block, indicating that its `wall` blockstate has been set
