@@ -72,8 +72,9 @@ File Name: `bridge.json`
 or
 
 2. rename the resource locations accordingly (`"[subfolder name]/[file name]"`)
-```
+
 - For your 2nd/3rd/4th... bridge, just replace the `1` with the correct number. If you reuse parts of another bridge, you will obviously have exceptions or just use a different pattern for numbering/naming the parts
+```
 {
     "elements": [{
         "directions": {
