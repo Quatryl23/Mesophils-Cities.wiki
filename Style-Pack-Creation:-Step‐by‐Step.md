@@ -79,5 +79,8 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * If you restructure your Style Pack´s loot table folder, you need to re-append the loot tables to the container blocks. Thus, it is recommended to think of a persistent structure before appending any loot tables
 
 ## 11. Adding house variation _(optional)_
+* There are two main approaches to house variation. You can use one or the other or combine them:
 
+### 11.1 Structure Processors
+### 11.2 Jigsaw generation
 ## 12. Adding remaining houses
