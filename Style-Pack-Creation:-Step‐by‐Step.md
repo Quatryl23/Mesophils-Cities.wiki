@@ -82,7 +82,7 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * There are two main approaches to house variation. You can use one or the other or combine them:
 
 ### 11.1 Structure Processors
-* The easier way involves [Structure Processors](https://minecraft.wiki/w/Processor_list). The structure is processed on placement and can be modified allowing for variety
+* This easier way of house variation involves [Structure Processors](https://minecraft.wiki/w/Processor_list). The structure is processed on placement and can be modified allowing for variety
 * You can use vanilla processors to apply simple changes
 * Nearly the whole appearance of a house can be changed using [Block Variation Processors](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Block-Variation-Processor)
 * Put the processor list files inside the `worldgen/processor_list` folder and add them to the corresponding [City Template Pool](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool)
