@@ -72,6 +72,8 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Repeat this for a few houses until you get used to building houses. Then continue with the following steps. Note that adding loot or house variations is not required for a complete style pack but can make your houses more detailed and thus more fun to explore. Another option is to first focus on completing the build process for all houses and then thinking about loot and house variation. In that case, skip steps 10 and 11 and continue with 12 first.
 
 ## 10. Adding loot _(optional)_
+* Loot can be a good addition to houses to make exploration more rewarding. You don´t need to use chests for loot, many other container blocks also support loot tables
+* Create [loot tables](https://minecraft.wiki/w/Loot_table), for example using [https://misode.github.io/loot-table](https://misode.github.io/loot-table), and apply them to your built structures´ containers by executing `/data modify block [blockpos] LootTable append [loottableID]`. Alternatively, you can use the Loot Table Wand item.
 
 ## 11. Adding house variation _(optional)_
 
