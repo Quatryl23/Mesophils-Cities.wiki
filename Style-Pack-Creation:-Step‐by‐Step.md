@@ -87,4 +87,6 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * Nearly the whole appearance of a house can be changed using [Block Variation Processors](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Block-Variation-Processor)
 * Put the processor list files inside the `worldgen/processor_list` folder and add them to the corresponding [City Template Pool](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool)
 ### 11.2 Jigsaw generation
+* This way of house variation uses [Jigsaw Blocks](https://minecraft.wiki/w/Jigsaw_Block) to generate smaller parts of a building randomly from a pool of built alternatives, e.g. single rooms or apartments in a big house
+* Jigsaw variation can be especially helpful for big, monotonuos houses containing multiple rooms or apartments of the exact same shape and size. For these, you can build the inner parts seperately and then distribute them randomly throughout the structure
 ## 12. Adding remaining houses
