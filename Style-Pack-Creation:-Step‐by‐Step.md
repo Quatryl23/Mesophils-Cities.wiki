@@ -82,5 +82,8 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 * There are two main approaches to house variation. You can use one or the other or combine them:
 
 ### 11.1 Structure Processors
+* The easier way involves [Structure Processors](https://minecraft.wiki/w/Processor_list). The structure is processed on placement and can be modified allowing for variety
+* You can use vanilla processors to apply simple changes
+* Nearly the whole appearance of a house can be changed using [Block Variation Processors]()
 ### 11.2 Jigsaw generation
 ## 12. Adding remaining houses
