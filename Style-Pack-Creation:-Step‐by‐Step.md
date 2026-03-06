@@ -73,7 +73,10 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 
 ## 10. Adding loot _(optional)_
 * Loot can be a good addition to houses to make exploration more rewarding. You don´t need to use chests for loot, many other container blocks also support loot tables
-* Create [loot tables](https://minecraft.wiki/w/Loot_table), for example using [https://misode.github.io/loot-table](https://misode.github.io/loot-table), and apply them to your built structures´ containers by executing `/data modify block [blockpos] LootTable append [loottableID]`. Alternatively, you can use the Loot Table Wand item.
+* Create [loot tables](https://minecraft.wiki/w/Loot_table), for example using [https://misode.github.io/loot-table](https://misode.github.io/loot-table)
+* Place these loot tables in the `loot_tables` folder of your Style Pack
+* Append them to your built structures´ containers by executing `/data modify block [blockpos] LootTable append [loottableID]`. Alternatively, you can use the Loot Table Wand item.
+* If you restructure your Style Pack´s loot table folder, you need to re-append the loot tables to the container blocks. Thus, it is recommended to think of a persistent structure before appending any loot tables
 
 ## 11. Adding house variation _(optional)_
 
