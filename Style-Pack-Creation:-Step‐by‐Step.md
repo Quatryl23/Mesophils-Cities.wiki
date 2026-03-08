@@ -80,7 +80,6 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 
 ## 11. Adding house variation _(optional)_
 * There are two main approaches to house variation. You can use one or the other or combine them:
-
 ### 11.1 Structure Processors
 * This easier way of house variation involves [Structure Processors](https://minecraft.wiki/w/Processor_list). The structure is processed on placement and can be modified allowing for variety
 * You can use vanilla processors to apply simple changes
@@ -89,4 +88,6 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 ### 11.2 Jigsaw generation
 * This way of house variation uses [Jigsaw Blocks](https://minecraft.wiki/w/Jigsaw_Block) to generate smaller parts of a building randomly from a pool of built alternatives, e.g. single rooms or apartments in a big house
 * Jigsaw variation can be especially helpful for big, monotonuos houses containing multiple rooms or apartments of the exact same shape and size. For these, you can build the inner parts seperately and then distribute them randomly throughout the structure
+
 ## 12. Adding remaining houses
+* Add all missing house structures
