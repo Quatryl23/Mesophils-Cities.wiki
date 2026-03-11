@@ -1,4 +1,4 @@
-_For the Jigsaw Variation, outer structure or parent structure refers to the structure which is generated through a City Template Pool and causes the generation of the smaller structure (template), referred to as Jigsaw template_
+_For the Jigsaw Variation, "outer structure" or "parent structure" refers to the structure which is generated through a City Template Pool and causes the generation of the smaller structure (template), referred to as "Jigsaw template"_
 
 To implement Jigsaw variation in your structures, you have to:
 
