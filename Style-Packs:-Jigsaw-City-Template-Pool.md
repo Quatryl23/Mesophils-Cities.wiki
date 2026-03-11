@@ -1,1 +1,1 @@
-_upcoming_
+**Jigsaw City Template Pools are always placed inside the `data/[pack id]/worldgen/city_template_pool/jigsaw` folder**
