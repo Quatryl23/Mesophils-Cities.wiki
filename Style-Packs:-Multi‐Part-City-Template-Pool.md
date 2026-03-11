@@ -55,7 +55,7 @@ Multi-Part City Template Pool refers to the json file specifing the [City Templa
     }]
 }
 ```
-`elements`: A list of multiple possible alternatives of the multi-part structure, each having a required `directions` field and an optional `weight`
+`elements`: A list of one or multiple possible alternatives of the multi-part structure, each having a required `directions` field and an optional `weight`
 
 `directions`: For one alternative of the structure, this field defines generation rules that apply to different orientations of the structure. Use `rotate` or `alt_rotate` (depends on the rotation of the saved structure) to apply to all orientations, `x` and `z` for structures on the two axes and `north`, `south`, `east` and `west` for that exact orientation.
 
