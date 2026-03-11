@@ -1,6 +1,6 @@
 **Jigsaw City Template Pools are always placed inside the `data/[pack id]/worldgen/city_template_pool/jigsaw` folder**
 
-Jigsaw City Template Pool refers to the json file referenced by [Jigsaw Blocks](https://minecraft.wiki/w/Jigsaw_Block) that are part of saved structure templates. It is based on and shares similarities with [Vanilla Template Pools](https://minecraft.wiki/w/Template_pool), but is very different due to its specific use for houses in the City. 
+Jigsaw City Template Pool (or Room Template Pool) refers to the json file referenced by [Jigsaw Blocks](https://minecraft.wiki/w/Jigsaw_Block) that are part of saved structure templates. It is based on and shares similarities with [Vanilla Template Pools](https://minecraft.wiki/w/Template_pool), but is very different due to its specific use for houses in the City. 
 
 # Syntax
 ```
