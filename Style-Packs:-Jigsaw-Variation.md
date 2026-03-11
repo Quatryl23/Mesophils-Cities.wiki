@@ -1,6 +1,6 @@
 _For the Jigsaw Variation, outer structure or parent structure refers to the structure which is generated through a City Template Pool and causes the generation of the smaller structure (template), referred to as Jigsaw template_
 
-To implement Jigsaw variation in your structures, you´ll need to:
+To implement Jigsaw variation in your structures, you have to:
 
 1. Decide which part of the structure should be randomly generated using Jigsaw blocks. The part has to be inside of the structure bounds and all alternative Jigsaw templates should have that exact size (most of the time)
 
