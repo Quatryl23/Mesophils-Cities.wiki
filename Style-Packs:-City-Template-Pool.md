@@ -27,7 +27,7 @@ City Template Pools always specify a list of entiries based on a resource locati
 
 `height`: The height for one structure, overrides `default_height`.  
 
-`processors`: The [structure processor lists](https://minecraft.wiki/w/Processor_list) applied when placing the structure. Can be one processor list or a list of processor lists. For each structure, the processor lists of that structure, the direction pool and the whole pool are added up to get the final processor list that is applied.  
+`processors`: The [structure processor lists](https://minecraft.wiki/w/Processor_list) applied when placing the structure. Can be one processor list or a list of processor lists. For each structure, the processor lists of that structure, the direction pool and the whole pool are combined to get the final processor list that is applied.  
  
 `directions`: List of pools that apply to specific orientations of the structure. Use `rotate` or `alt_rotate` (depends on the rotation of the saved structure) to apply to all orientations, `x` and `z` for structures on the two axes and `north`, `south`, `east` and `west` for that exact orientation.  
 
