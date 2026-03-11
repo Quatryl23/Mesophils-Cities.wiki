@@ -95,7 +95,7 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 You can now use your Style Pack when playing Mesophil´s Cities. You can release that Style Pack on Modrinth or Curseforge as Data Pack or wrapped as a Mod. Remember to add all required dependencies including Mesophil´s Cities. We are very excited to see and try your Style Packs. When you release your Style Pack, feel free to contact us and we might feature your Style Pack through links on the Mod page or ingame.
 If you still feel like expanding the pack, you can update the pack by:
 - Adding more house variations (especially for common house sizes)
-- Making the streets, bridges or train routes more detailed (e.g. using [Jigsaw Blocks](https://minecraft.wiki/w/Jigsaw_Block))
+- Making the streets, bridges or train routes more detailed (e.g. using [Jigsaw Variation](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Jigsaw-Variation))
 - Adding train station variants
 - Implementing loot (if not already done, see 10) or improving the loot implementation in the city
 - Implementing variation processors (if not already done, see 11.1) or adding more variations and variants
