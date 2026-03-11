@@ -1,6 +1,7 @@
 **City Template Pools are always placed inside the `data/[pack id]/worldgen/city_template_pool` folder**
 
-For the Bridge or Station Template Pool, see [here](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Multi%E2%80%90Part-City-Template-Pool)
+City Template Pools set the generation rules for simple structures in the City, such as houses, streets, train routes. For complex structures, like bridges or train stations, one City Template Pool is required for every 48x48 blocks (3x3 chunks) part and additionally a [special pool](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Multi%E2%80%90Part-City-Template-Pool) referencing the City Template Pool of each part.
+City Template Pools always specify a list of entiries based on a resource location of the template to spawn and optionally additional height and processor list parameters.
 
 # Syntax
 ```
