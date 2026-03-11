@@ -98,4 +98,5 @@ If you still feel like expanding the pack, you can update the pack by:
 - Adding train station variants
 - Implementing loot (if not already done, see 10) or improving the loot implementation in the city
 - Implementing variation processors (if not already done, see 11.1) or adding more variations and variants
-- Adding variation for houses using the Jigsaw system (if not already done, see 11.2) 
+- Adding variation for houses using the Jigsaw system (if not already done, see 11.2)
+- Requesting a feature for Style Pack creation that would make your Style Pack better (feel free to ask)
