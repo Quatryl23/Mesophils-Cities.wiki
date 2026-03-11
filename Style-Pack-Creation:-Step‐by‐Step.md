@@ -1,5 +1,3 @@
-**THIS WIKI SECTION IS CURRENTLY WORK IN PROGRESS. IT WILL BE EXPANDED SIGNIFICANTLY IN THE NEXT FEW WEEKS.**
-
 _This step-by-step tutorial is designed to guide you through the process of creating a complete Style Pack. This does not mean that your Style Pack must be created exactly in that way or contain all the mentioned content._
 
 As someone who already knows how Style Packs are created, I can´t be sure that I didn´t overlook or forget important details when writing this. If something is unclear to you, please ask for help by opening a new issue. This will help making the tutorial as good and accessible as possible. Thank you!
