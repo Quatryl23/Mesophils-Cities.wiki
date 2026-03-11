@@ -1,4 +1,4 @@
-**City Template Pools are always placed inside the `data/[pack id]/worldgen/city_template_pool` folder**
+Multi-Part City Template Pools refers to the json files specifing the [City Template Pools](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-City-Template-Pool) of the individual parts of large structures, currently the bridge and the train station, which are both placed inside the `data/[pack id]/worldgen/city_template_pool/special` folder
 
 # Syntax
 ### Bridge (`bridge.json`)
