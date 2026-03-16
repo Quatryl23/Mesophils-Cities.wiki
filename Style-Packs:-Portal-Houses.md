@@ -9,9 +9,15 @@ The downmost blocks of the portal always generate at y=63, so if your building g
 
 ![](https://github.com/user-attachments/assets/122813dd-9b91-4384-b33a-1cab367e53ae)
 
-The relative x and z position of the portal is also fixed:
+The relative x and z position of the portal is also fixed
+
+`portal_house_x`:
 
 ![](https://github.com/user-attachments/assets/cbd27647-cc4a-4f0a-a864-4ca09cfe0075)
+
+
+`portal_house_z`:
+
 ![](https://github.com/user-attachments/assets/a57265ef-da27-4c37-a142-71ba738a5502)
 
 
