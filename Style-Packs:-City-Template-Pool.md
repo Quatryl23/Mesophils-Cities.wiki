@@ -127,7 +127,7 @@ File Name: `path_004004.json`
 ```
 
 ## House
-File Name: `[X][Z].json`, with `[X]` and `[Z]` being the structure size along the respective axis. Make sure to always use 3 digits for `[X]` and 3 digits for `[Z]` (e.g. `016024.json` instead of `1624.json`)
+File Name: `[X][Z].json`, with `[X]` and `[Z]` being the structure size along the respective axis. Make sure to always use 3 digits for `[X]` and 3 digits for `[Z]` (e.g. `016024.json` instead of `1624.json`). For the [Portal Houses](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Portal-Houses), `portal_house_x.json` and `portal_house_z.json`
 
 * Replace `STYLE_PACK_NAME` and `HEIGHT`
 
