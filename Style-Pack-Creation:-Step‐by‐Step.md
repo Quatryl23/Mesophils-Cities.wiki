@@ -90,6 +90,7 @@ Additionally, you can use mods to help you building. Mods like [WorldEdit](https
 
 ## 12. Adding remaining houses
 * Add all missing house structures. Remember that the generation frequencies of the different house sizes differ drastically, so the most special houses should not be build on a plot responsible for >2% of all generated houses
+* Don´t forget to add the [Portal Houses](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Portal-Houses) as well
 
 # 🏁 Your Style Pack is now complete 🏁
 You can now use your Style Pack when playing Mesophil´s Cities. You can release that Style Pack on Modrinth or Curseforge as Data Pack or wrapped as a Mod. Remember to add all required dependencies including Mesophil´s Cities. We are very excited to see and try your Style Packs. When you release your Style Pack, feel free to contact us and we might feature your Style Pack through links on the Mod page or ingame.
