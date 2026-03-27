@@ -5,7 +5,7 @@ Jigsaw City Template Pool (or Room Template Pool) refers to the json file refere
 # Syntax
 ```
 {
-    "processors": "mesophils_cities_classic:merge_nodes",
+    "processors": "mesophils_cities_classic:random_terracotta",
     "add_parent_processors": true,
     "replace_existing_blocks": false,
     "elements": [
