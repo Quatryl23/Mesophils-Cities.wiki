@@ -2,7 +2,7 @@
 
 Structure processor that replaces all blocks of a specified type with a random block from a specified selection
 
-# Syntax
+# Syntax (In a `processor_list` file)
 ```
 [{
     "processor_type": "mesophils_cities:block_variation",
