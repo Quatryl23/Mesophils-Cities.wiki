@@ -13,4 +13,4 @@ Structure processor that keeps all existing blocks from being overwritten by the
 
 `tag`: Block tag of the unprotected blocks
 
-**Note: This processor might not be usable in data packs**
+**Note: This processor might not work in data packs**
