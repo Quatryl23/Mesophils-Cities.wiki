@@ -9,7 +9,7 @@ Structure processor that keeps all existing blocks from being overwritten by the
     "tag": "#mesophils_cities:city_ground"
 }]
 ```
-`"processor_type": "mesophils_cities:instant_loot"`: Always required
+`"processor_type": "mesophils_cities:unprotected_blocks"`: Always required
 
 `tag`: Block tag of the unprotected blocks
 
