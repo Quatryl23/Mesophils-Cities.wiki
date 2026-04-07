@@ -1,4 +1,4 @@
-Mesophil´s Cities adds a handful of structure processors:
+Mesophil´s Cities adds a handful of [Structure Processors](https://minecraft.wiki/w/Processor_list):
 
 - [Block Variation Processor](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Block-Variation-Processor): Replaces specified blocks with specified variations
 
