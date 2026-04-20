@@ -1,6 +1,6 @@
 Mesophil´s Cities adds a handful of [Structure Processors](https://minecraft.wiki/w/Processor_list):
 
-| Processor | Id | Effect |
+| Processor | ID | Effect |
 | --- | --- | --- |
 | [Block Variation Processor](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Block-Variation-Processor) |`mesophils_cities:block_variation` | Replaces specified blocks with specified variations
 | [Instant Loot Processor](https://github.com/Quatryl23/Mesophils-Cities/wiki/Style-Packs:-Instant-Loot-Processor) |`mesophils_cities:instant_loot` | Fills a container or container-like block with the result of a loot table
